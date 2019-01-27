@@ -5,8 +5,8 @@
 ## Table of Content
 * [Useful Things](#useful-things)
 * [Tags](#tags)
-*
-*
+* [Tables](#tables)
+* [Forms](#forms)
 
 ## Useful things
 ### Identifier attributes
@@ -18,6 +18,7 @@
 ```
 <!--     -->
 ```
+***
 ## Tags
 | Tag | Name | Attribute | Description |
 | --- | --- | --- | --- |
@@ -43,6 +44,7 @@
 ### Inline styles tags
 * `<em></em>`   italic
 * `<strong></strong>`    bold
+***
 ## Tables
 | Tags | Name | Attribute | Description |
 | --- | --- | --- | --- |
@@ -54,3 +56,35 @@
 | \<td>\</td> | Table data| colspan="2" | Data spans 2 columns |
 | | | rowspan="2" | Data spans 2 rows |
 | \<th>\</th> | Table heading | scope="" | row, col |
+***
+## Forms
+* `<form></form>`
+* Attributes
+  * `action="/example.html"`
+  * `method="POST"`
+### Elements
+| Tags | Name | Attribute | | | | | 
+| --- | --- | --- | --- | --- | --- | --- |
+| \<section>\</section> | 
+| \<input>\</input> | type="text" | name="" | value="" | id="" <br> for the label | list="" <br> used with datalist |
+| | type="password" | 
+| | type="number" | | | | step="1" |
+| | type="range" | | | | step="1" | min="" <br> max="" |
+| | type="checkbox" | name | value | id |
+| | type="radio" | name | value | id |
+| | type="submit" | value |
+| \<select>\</select> | id | name |
+| | \<option>\</option> | value |
+| \<datalist>\</datalist> | id | | | | | used with input type text, and options |
+| \<textarea></textarea> | name | id | rows="3" | cols="30" |
+| \<label>\</label> | for="" <br> input id |
+### Data validation
+| Element | Attributes | | 
+| --- | --- | --- |
+| | required |
+| \<input>\</input> | type="number" | min="" <br> max="" |
+| | | minlength="" <br> maxlength="" |
+| | pattern="[0-9]{14,16}" | [More about regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) |
+
+
+[Top](#this-page-is-all-about-html)
