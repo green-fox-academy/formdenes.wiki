@@ -4,6 +4,7 @@
 * [Basics](#basics)
 * [Environment variables](#environment-variables)
 * [Commands](#frequently-used-commands)
+* [Git](#git)
 
 ***
 ## Basics
@@ -51,3 +52,22 @@
 | | | -r | Recursive |
 | | | -l | Files with matches |
 | sed | Stream Editor | 's/search/replacement/g' | s-substitution g-global |
+***
+***
+## Git
+| Name | Description |  |  |
+| --- | --- | --- | --- |
+| init | Create repo. |
+| clone | 
+| add | adding files to staging area | . | Adding all files | 
+| status | check status of working tree |
+| commit | committing changes from staging area | -m | "commit message" |
+| push | push to remote repo | origin <branch> |
+| pull | pull from remote repo |
+| clone | copy repo to current folder |
+| checkout | crate a new branch "feature_x" | -b feature_x |
+|  | | master | switch back to master | 
+| branch | delete the branch "feature_x" | -d feautre_x |
+| merge | merging current branch with <branch> | <branch> |
+| diff | preview changes | <source branch> <target branch> |
+| fetch | pull without merge | 
