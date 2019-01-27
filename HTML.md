@@ -40,3 +40,17 @@
 | | | controls | Basic video controls | 
 | \<div>\</div> | Div tag | 
 | \<link> | Link CSS file to HTML doc. (empty) |
+### Inline styles tags
+* `<em></em>`   italic
+* `<strong></strong>`    bold
+## Tables
+| Tags | Name | Attribute | Description |
+| --- | --- | --- | --- |
+| \<table>\</table> | Table element |
+| \<thead>\</thead> | Table head |
+| \<tbody>\</tbody> | Table body |
+| \<tfoot>\</tfoot> | Table footer |
+| \<tr>\</tr> | Table row |
+| \<td>\</td> | Table data| colspan="2" | Data spans 2 columns |
+| | | rowspan="2" | Data spans 2 rows |
+| \<th>\</th> | Table heading | scope="" | row, col |
