@@ -1,9 +1,9 @@
 # This is where all Command Line Input things go
 ***
 ## CLI - Table of Content
-* [Basics](##basics)
-* [Environment variables](##environment-variables)
-* [Commands](##frequently-used-commands)
+* [Basics](#basics)
+* [Environment variables](#environment-variables)
+* [Commands](#frequently-used-commands)
 
 ***
 ## Basics
