@@ -1,7 +1,12 @@
 # This is where all Command Line Input things go
 ***
-## CLI
+## CLI - Table of Content
+* [Basics](##basics)
+* [Environment variables](##environment-variables)
+* [Commands](##frequently-used-commands)
+
 ***
+## Basics
 |  | Full Name | Description |
 | --- | --- | --- |
 | stdin | Standard Input | Information inputted into the terminal through input device. |
