@@ -5,6 +5,7 @@
 * [Environment variables](#environment-variables)
 * [Commands](#frequently-used-commands)
 * [Git](#git)
+* [Bash scripting](#bash-scripting)
 
 ***
 ## Basics
@@ -53,7 +54,6 @@
 | | | -l | Files with matches |
 | sed | Stream Editor | 's/search/replacement/g' | s-substitution g-global |
 ***
-***
 ## Git
 | Name | Description |  |  |
 | --- | --- | --- | --- |
@@ -71,3 +71,55 @@
 | merge | merging current branch with <branch> | <branch> |
 | diff | preview changes | <source branch> <target branch> |
 | fetch | pull without merge | 
+***
+## Bash scripting
+### Variables
+* `greeting="Hello"`
+* accessing: `$greeting`
+### Conditional
+```
+if [$index -lt 5]
+then
+ echo $index  
+else  
+ echo 5  
+fi
+```
+#### Operators
+* Equal: =
+* Not equal: = 
+* Less than or equal: -le
+* Less than: lt
+* Greater than or equal: -ge
+* Greater than: -gt
+* Is null: -z
+* Equal: ==
+* Not equal: !=
+### Loops
+```
+for word in $paragraph
+do
+ echo $word
+done
+```
+```
+while [$index -lt 5 ]
+do
+ echo $index
+ index=$((index + 1))
+done
+```
+```
+until [$index -eg 5]
+do
+ echo $index
+ index=$((index + 1))
+done
+```
+### Inputs
+* read number
+* `$1, $2, ...`
+* `files=/some/directory/*`
+### Aliases
+* `alias saycolors='./saycolors.sh'`
+* `alias saycolors='./saycolors.sh"green"'`
