@@ -71,5 +71,37 @@ text-transform:|uppercase;|
 |||right;|the right side of the element will not touch any other element within the same containing elemnt.|
 |||both;|neither side ofthe element will touch any other element within same containing element.|
 |||none;|the elemnt can touch either side.|
+***
+## Grid
+|Name|Value|
+|---|---|
+|grid-template-columns|100px 200px;|
+||20% 50%|
+|grid-template-area|200px 300px;|
+||40% 60%|
+|grid-template|200px 300px/100px 200px;|
+||40% 60%/20% 50%;|
+|grid-template-area|
+|grid-gap|20px 10px; <br> rows columns|
+|grid0row-start/grid-row-end|1;/3/|
+||span 2; <br>relative|
+|grid-column-start/grid-column-end|1;/3;|
+||span 2; <br>realtive|
+|grid-area|2/3/4/span 5;|
+||row start / coumn start / row end / column end|
+
+|||
+|---|---|
+|grid-template-areas|"header header" <br> "nav nav" <br> "left right" <br> "footer footer";|
+|justify-items|start; end; center; stretch;|
+|justify-content|start; end; center; stretch; space-around; space-between; space-evenly;|
+|justify-self|start; end; center; stretch;|
+|align-items|start; end; center; stretch;|
+|align-content|start; end; center; stretch; space-around; space-between; space-evenl;|
+|align-self|start; end; center; stretch;|
+|grid-auto-rows| px; %; fr;|
+|grid-auto-columns| px; %; fr;|
+|grid-auto-flow|row; column; dense;|
+
 
 [Top](#table-of-content)
