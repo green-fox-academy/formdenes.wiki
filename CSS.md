@@ -41,6 +41,35 @@ text-transform:|uppercase;|
 |text-align:| center;|default|
 ||left;|
 ||right;|
-
+|line-height: | 1.2;|
+| |12px;|
+|background-image:|url("https://www.example.com/image.jpg");|
+| | url("images/mountains.jpg");|
+||
+|margin:| 30px 20px 15px 5px;|top right bottom left|
+||30px 15px;|top-bottom right-left|
+||auto;|
+||25%;|
+|padding:|same as margin|
+|border-top| width| 1px|
+||color|blue|
+||style|dashed, dotted, double, groove, inset, outset, ridge, solid|
+||radius:|
+|box-sizing:|content-box;|default|
+||border-box;|
+|position:|static;|default|
+||relative;|top: 20px; <br>bottom: 50%;<br>left:<br>right:|
+||absolute;|ua.|
+||fixed;|ua|
+|display:|inline;|
+||block;|https://developer.mozilla.org/en-US/docs/Web/HTML/Block-level_elements|
+||inline-block;|
+||grid;|
+|depth|z-index:|2;|
+||float:|left;right;
+||clear:|left;| the left side of the element will not touch any other element within the same containing elemnt.|
+|||right;|the right side of the element will not touch any other element within the same containing elemnt.|
+|||both;|neither side ofthe element will touch any other element within same containing element.|
+|||none;|the elemnt can touch either side.|
 
 [Top](#table-of-content)
