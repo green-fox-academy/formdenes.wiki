@@ -15,7 +15,7 @@
   * no error
 
 ### Try, catch, finally, throw
-
+#### Simple demostration
 ```javascript
 try{
   console.log('Start of try runs');
@@ -28,6 +28,7 @@ try{
 }
 console.log('...Then the execution continues');
 ```
+#### Simple demonstration of throw
 ```javascript
 let json = '{"age": 3- }';
 try{
@@ -46,14 +47,16 @@ This mode will block the flow of the code, until its done.
 ```javascript
 var fs = require('fs');
 
-var readMe fs.eadFileSync('../dir/file.txt', 'utf8'); //This will read the file syncronusly, used utf8 encoding
+//This will read the file syncronusly, used utf8 encoding
+var readMe fs.eadFileSync('../dir/file.txt', 'utf8'); 
 
-fs.writeFileSync('../dir/writeMe.txt', readMe); //This will write the context of readMe to the file syncronusly
+//This will write the context of readMe to the file syncronusly
+fs.writeFileSync('../dir/writeMe.txt', readMe); 
 
 ```
 ### Asyncronus mode
 
-```javascritp
+```javascript
 var fs = require('fs');
 
 fs.eadFile('../dir/file.txt', 'utf8', function(err, data){   //The function is the callback function
