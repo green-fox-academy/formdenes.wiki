@@ -18,7 +18,21 @@
 ```
 <!--     -->
 ```
-![HTML Element](https://raw.githubusercontent.com/formdenes/mystuff/master/wiki/grumpy-cat-small.png?token=AqxLN3hgNR1yK-4bToELFxBVsRSEctwHks5cT2cdwA%3D%3D)
+### HTML Anatomy
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>My test page</title>
+  </head>
+  <body>
+    <img src="images/firefox-icon.png" alt="My test image">
+  </body>
+</html>
+```
+### HTML Element
+![HTML Element](https://raw.githubusercontent.com/formdenes/mystuff/master/wiki/pictures/grumpy-cat-small.png?token=AqxLNxbcBq7uadXbWXGsJdNRR0s1O1Ntks5cT2hgwA%3D%3D)
 ***
 ## Tags
 | Tag | Name | Attribute | Description |
