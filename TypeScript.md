@@ -1,8 +1,12 @@
 # TS everywhere 
-* Arrays
+* [Strings](#strings)
+* [Arrays](#arrays)
 * Functions
 * Data structures
 * Drawing
+
+## Stings
+
 
 ## Arrays
 |Methods | Description|
@@ -12,4 +16,21 @@
 |filter()| returns a new array which contains only the elements, which satisfies the expression|
 |forEach()| calls a function for every element of the ~|
 |indexOf()|returns the index of a specified value within the ~. Returns -1 if its not found.|
-| 
+| join()| joins all elements into a string|
+|lastIndexOf()| returns the last index of a specified value within the ~. Returns -1 if its not found.|
+|map()|Creates a new array with the results of calling a provided function on every element in this array|
+|pop()|Removes the last element from an array and returns that element.|
+|push()|Adds one or more elements to the end of an array and returns the new length of the array.|
+|reduce()|Apply a function simultaneously against two values of the array (from left-to-right) as to reduce it to a single value.|
+|reduceRight()|Apply a function simultaneously against two values of the array (from right-to-left) as to reduce it to a single value.|
+|reverse()|Reverses the order of the elements of an array -- the first becomes the last, and the last becomes the first.|
+|shift()|Removes the first element from an array and returns that element.|
+|slice()|Extracts a section of an array and returns a new array.|
+|some()|Returns true if at least one element in this array satisfies the provided testing function.|
+|sort()|Sorts the elements of an array.|
+|splice()|Adds and/or removes elements from an array.|
+|toString()|Returns a string representing the array and its elements.|
+|unshift()|Adds one or more elements to the front of an array and returns the new length of the array.|
+
+
+
