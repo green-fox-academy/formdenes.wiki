@@ -3,8 +3,9 @@
 * [Strings](#strings)
 * [Arrays](#arrays)
 * Functions
-* Data structures
+* [Data structures](#data-structures)
 * Drawing
+* [Classes, objects](#classes-and-objects)
 
 ## Stings
 
@@ -33,6 +34,26 @@
 |toString()|Returns a string representing the array and its elements.|
 |unshift()|Adds one or more elements to the front of an array and returns the new length of the array.|
 
+## Data structures
+
+## Classes, and objects
+
+```typescript
+class Car{
+  //field
+  engine:string;
+
+  //constructor
+  constructor(engine:string) {
+    this.engine = engine;
+  }
+  
+  //function/method
+  disp():void {
+    console.log("Engine is : "+this.engine);
+  }
+}
+```
 
 
 [Top](#table-of-content)
