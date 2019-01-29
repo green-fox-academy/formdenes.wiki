@@ -1,4 +1,5 @@
 # TS everywhere 
+## Table of content
 * [Strings](#strings)
 * [Arrays](#arrays)
 * Functions
@@ -34,3 +35,4 @@
 
 
 
+[Top](#table-of-content)
