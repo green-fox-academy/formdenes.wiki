@@ -54,6 +54,35 @@ class Car{
   }
 }
 ```
+### Crating new instance of the object
+```typescript
+//create an object
+let obj = new Car("Engine 1");
+```
+### Accessing Attributes and Functions
+```typescript
+//access the field
+console.log("Reading attribute value Engine as: " + obj.engine); //Reading attribute value Engine as: Engine 1
+//access the function
+obj.disp(); //Function displays Engine is: Engine 1
+```
+### Class inheritance - child classes
+```typescript
+class Shape{
+  Area:number;
+  
+  constructor(a:number){
+    this.Area = a;
+  }
+}
 
+class Circle extends Shape{
+  disp():void {
+    console.log("Area of the circle: " + this.Area);
+  }
+}
+let obj = new Circle(223);
+obj.disp(); //Ara of the Circle: 223
+```
 
 [Top](#table-of-content)
