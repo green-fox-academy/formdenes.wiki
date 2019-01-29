@@ -45,22 +45,22 @@ try{
 ### Syncronus mode
 This mode will block the flow of the code, until its done.
 ```javascript
-var fs = require('fs');
+let fs = require('fs');
 
 //This will read the file syncronusly, used utf8 encoding
-var readMe fs.eadFileSync('../dir/file.txt', 'utf8'); 
+let readMe = fs.eadFileSync('readMe.txt', 'utf8'); 
 
 //This will write the context of readMe to the file syncronusly
-fs.writeFileSync('../dir/writeMe.txt', readMe); 
+fs.writeFileSync('writeMe.txt', readMe); 
 
 ```
 ### Asyncronus mode
 
 ```javascript
-var fs = require('fs');
+let fs = require('fs');
 
-fs.eadFile('../dir/file.txt', 'utf8', function(err, data){   //The function is the callback function
-  fs.writeFile('../dir/writeMe.txt', data); //This will only write the data, if the file is fully read
+fs.eadFile('readMe.txt', 'utf8', function(err, data){   //The function is the callback function
+  fs.writeFile('writeMe.txt', data); //This will only write the data, if the file is fully read
 });
 
 //The codes here would run while doing the reading and writing above
