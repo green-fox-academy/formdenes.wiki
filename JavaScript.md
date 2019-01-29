@@ -48,7 +48,7 @@ This mode will block the flow of the code, until its done.
 const fs = require('fs');
 
 //This will read the file syncronusly, used utf8 encoding
-let readMe = fs.eadFileSync('readMe.txt', 'utf8'); 
+let readMe = fs.readFileSync('readMe.txt', 'utf8'); 
 
 //This will write the context of readMe to the file syncronusly
 fs.writeFileSync('writeMe.txt', readMe); 
@@ -59,7 +59,7 @@ fs.writeFileSync('writeMe.txt', readMe);
 ```javascript
 cont fs = require('fs');
 
-fs.eadFile('readMe.txt', 'utf8', function(err, data){   //The function is the callback function
+fs.readFile('readMe.txt', 'utf8', function(err, data){   //The function is the callback function
   fs.writeFile('writeMe.txt', data); //This will only write the data, if the file is fully read
 });
 
