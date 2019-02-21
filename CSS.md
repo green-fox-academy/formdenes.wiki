@@ -6,6 +6,7 @@
 * [Selectors](#selectors)
 * [Declarations](#declarations)
 * [Positioning](#positioning)
+* [Flexbox](#flexbox)
 * [Grid](#grid)
 
 ## Useful stuff
