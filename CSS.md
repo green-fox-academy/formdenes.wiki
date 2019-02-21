@@ -87,11 +87,8 @@ text-transform:|uppercase;|
 float: || takes the element out of the normal flow of the document
 || left;| floating element to the left
 ||right;|floating element to the right
-`.title:after{
-content: '';
-display: block;
-clear: both;` | | restoring normal document flow after floating
-overflow: | hidden; | sets overflow to hedden
+`.title:after{content: '';display: block;clear: both;` | | restoring normal document flow after floating
+overflow: | hidden; | sets overflow to hidden
 ||visible;| sets overflow to visible
 || scroll 
 
