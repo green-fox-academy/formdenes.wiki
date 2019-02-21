@@ -80,6 +80,13 @@ text-transform:|uppercase;|
 |||both;|neither side ofthe element will touch any other element within same containing element.|
 |||none;|the elemnt can touch either side.|
 ***
+## Positioning
+|Property |Value |Description|
+|---|---|---|
+float: | left;| floating element to the left
+|right;|floating element to the right
+
+
 ## Grid
 |Name|Value|
 |---|---|
