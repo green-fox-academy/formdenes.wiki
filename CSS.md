@@ -120,6 +120,7 @@ justify-content:| center| position flex elements on the main axes to the center|
 ||space-around|position flex elements on the main axes with even spaces in between and half spaces on the start and end|
 ||space-between|position flex elements on the main axes with even spaces in between|
 align-items:|same as justify-content|position flex elements on the cross axes
+order:|0|(default)lower number goes first, higher ones go to later
 
 
 
