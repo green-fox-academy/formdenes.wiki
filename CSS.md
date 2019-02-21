@@ -113,14 +113,14 @@ flex-wrap: |nowrap | (default) no wrap|
 ||wrap-reverse;|elements wrap upwards|
 flex-basis:|200px;|elements will have 200px starting size and shrink below that, if they cannot wrap|
 flex: |1 0 200px;| grow, shrink, basis|
-||1|grow=1, shrink=0, basis=0|
-justify-content:| center| position flex elements on the main axes to the center|
-||flex-start|position flex elements on the main axes to the start|
-||flex-end|position flex elements on the main axes to the end|
-||space-around|position flex elements on the main axes with even spaces in between and half spaces on the start and end|
-||space-between|position flex elements on the main axes with even spaces in between|
-align-items:|same as justify-content|position flex elements on the cross axes
-order:|0|(default)lower number goes first, higher ones go to later
+||1;|grow=1, shrink=0, basis=0|
+justify-content:| center;| position flex elements on the main axes to the center|
+||flex-start;|position flex elements on the main axes to the start|
+||flex-end;|position flex elements on the main axes to the end|
+||space-around;|position flex elements on the main axes with even spaces in between and half spaces on the start and end|
+||space-between;|position flex elements on the main axes with even spaces in between|
+align-items:||same as justify-content|position flex elements on the cross axes
+order:|0;|(default) lower number goes first, higher ones go to later
 
 
 
