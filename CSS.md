@@ -5,6 +5,7 @@
 * [Useful stuff](#useful-stuff)
 * [Selectors](#selectors)
 * [Declarations](#declarations)
+* [Positioning](#positioning)
 * [Grid](#grid)
 
 ## Useful stuff
@@ -83,8 +84,10 @@ text-transform:|uppercase;|
 ## Positioning
 |Property |Value |Description|
 |---|---|---|
-float: | left;| floating element to the left
-|right;|floating element to the right
+float: || takes the element out of the normal flow of the document
+|| left;| floating element to the left
+||right;|floating element to the right
+
 
 
 ## Grid
