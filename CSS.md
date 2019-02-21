@@ -87,10 +87,12 @@ text-transform:|uppercase;|
 float: || takes the element out of the normal flow of the document
 || left;| floating element to the left
 ||right;|floating element to the right
-```.title:after{
+```
+.title:after{
 content: '';
 display: block;
-clear: both;``` | | restoring normal document flow after floating
+clear: both;
+``` | | restoring normal document flow after floating
 
 
 ## Grid
