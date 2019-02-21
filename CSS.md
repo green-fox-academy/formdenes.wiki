@@ -92,7 +92,8 @@ float: || takes the element out of the normal flow of the document
 content: '';
 display: block;
 clear: both;
-``` | | restoring normal document flow after floating
+``` 
+| | restoring normal document flow after floating
 
 
 ## Grid
