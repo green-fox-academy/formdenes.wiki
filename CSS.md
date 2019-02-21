@@ -103,6 +103,14 @@ overflow: | hidden; | sets overflow to hidden
 
 |Property|Value|Description|
 |---|---|---|
+flex-grow:| 1;|element will grow in the rate of `1`|
+flex-shrink:| 1;|element will shrink in the rate of `1`|
+flex-wrap: |nowrap | (default) no wrap|
+||wrap;|Elements will wrap if they reach min-width|
+||wrap-reverse;|elements wrap upwards|
+flex-basis:|200px;|elements will have 200px starting size and shrink below that, if they cannot wrap|
+flex: |1 0 200px;| grow, shrink, basis|
+||1|grow=1, shrink=0, basis=0|
 
 
 
