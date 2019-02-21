@@ -101,8 +101,11 @@ overflow: | hidden; | sets overflow to hidden
 }
 ```
 
+
 |Property|Value|Description|
 |---|---|---|
+flex-flow:|row| main axes is horizontal
+flex-flow:|column;| main axes is vertical
 flex-grow:| 1;|element will grow in the rate of `1`|
 flex-shrink:| 1;|element will shrink in the rate of `1`|
 flex-wrap: |nowrap | (default) no wrap|
@@ -111,6 +114,13 @@ flex-wrap: |nowrap | (default) no wrap|
 flex-basis:|200px;|elements will have 200px starting size and shrink below that, if they cannot wrap|
 flex: |1 0 200px;| grow, shrink, basis|
 ||1|grow=1, shrink=0, basis=0|
+justify-content:| center| position flex elements on the main axes to the center|
+||flex-start|position flex elements on the main axes to the start|
+||flex-end|position flex elements on the main axes to the end|
+||space-around|position flex elements on the main axes with even spaces in between and half spaces on the start and end|
+||space-between|position flex elements on the main axes with even spaces in between|
+align-items:|same as justify-content|position flex elements on the cross axes
+
 
 
 
