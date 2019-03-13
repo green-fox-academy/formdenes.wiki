@@ -1,4 +1,4 @@
-# __This__ should _be_ very long, css is very extensive.
+# This should be very long, css is very extensive.
 
 ## Table of content
 * [Box model](https://github.com/formdenes/mystuff/tree/master/wiki/pictures/box-model)
@@ -23,7 +23,7 @@
 | #title | ID |
 
 `!important`
-* Can be applied to specific attributs instead of full rules.
+* Can be __applied__ _to_ _**specific**_ attributs instead of full rules.
 * It will override any style no matter how specific it is.
 * Avoid using it! 
 
