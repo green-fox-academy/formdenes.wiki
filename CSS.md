@@ -23,7 +23,7 @@
 | #title | ID |
 
 `!important`
-* Can be <strong>applied</strong> _to_ _**specific**_ attributs instead of full rules.
+* Can be applied to specific attributs instead of full rules.
 * It will override any style no matter how specific it is.
 * Avoid using it! 
 
