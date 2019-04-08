@@ -1,10 +1,10 @@
-# Everything you should know about Megalotis Aveniture
+# Everything you should know about Megalotis Aventurine
 
 ## Table of Content
 * [Members](#members)
 * [Teaching Materials](#teaching-materials)
-  * [0th Week](0th-week)
-  * [1st Week](1st-week)
+  * [0th Week](#0th-week)
+  * [1st Week](#1st-week)
 
 ## Members
 * Formanek Dénes 
@@ -41,3 +41,5 @@
 ### 1st week
 
 [Week Start](https://docs.google.com/presentation/d/1n6siKHlJxOgbGmFkvS3ICdmbR-hK7PH2aNrb4b8q9oI/edit)
+
+[Top](#everything-you-should-know-about-megalotis-aventurine)
