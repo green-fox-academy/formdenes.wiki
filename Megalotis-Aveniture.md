@@ -1,5 +1,11 @@
 # Everything you should know about Megalotis Aveniture
 
+## Table of Content
+* [Members](#members)
+* [Teaching Materials](#teaching-materials)
+  * [0th Week](0th-week)
+  * [1st Week](1st-week)
+
 ## Members
 * Formanek Dénes 
   * formdenes@gmail.com
@@ -32,6 +38,6 @@
 [Scrum](https://github.com/green-fox-academy/teaching-materials/blob/master/material/agile/scrum.md)<br>
 [Golden Acorn app](https://github.com/green-fox-academy/teaching-materials/tree/master/project-phase/0th-week-projects/react/simple-golden-acorn-app)
 
-### 1th week
+### 1st week
 
 [Week Start](https://docs.google.com/presentation/d/1n6siKHlJxOgbGmFkvS3ICdmbR-hK7PH2aNrb4b8q9oI/edit)
