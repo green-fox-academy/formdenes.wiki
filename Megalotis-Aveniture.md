@@ -26,10 +26,10 @@
 
 ### 0th week
 
-[Week Start](https://docs.google.com/presentation/d/1FH4C8fz7Oi_2or0ikOUWfs1tVGSL13UFhdgQqXVBvMo/edit#slide=id.g55cfe2832b_0_34)
-[Class Mentoring](https://docs.google.com/spreadsheets/d/1Jt1MPc5MRu7_jtVObUcpoden2ZKCqCakHe6FOpAIHzU/edit#gid=1107845142)
+[Week Start](https://docs.google.com/presentation/d/1FH4C8fz7Oi_2or0ikOUWfs1tVGSL13UFhdgQqXVBvMo/edit#slide=id.g55cfe2832b_0_34)<br>
+[Class Mentoring](https://docs.google.com/spreadsheets/d/1Jt1MPc5MRu7_jtVObUcpoden2ZKCqCakHe6FOpAIHzU/edit#gid=1107845142)<br>
 
-[Scrum](https://github.com/green-fox-academy/teaching-materials/blob/master/material/agile/scrum.md)
+[Scrum](https://github.com/green-fox-academy/teaching-materials/blob/master/material/agile/scrum.md)<br>
 [Golden Acorn app](https://github.com/green-fox-academy/teaching-materials/tree/master/project-phase/0th-week-projects/react/simple-golden-acorn-app)
 
 ### 1th week
